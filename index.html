@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<title>Will You Be My Girlfriend? 💕</title>
+<meta name="theme-color" content="#ff6fb0" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Our Weekend" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Pacifico&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="hearts-bg" class="hearts-bg" aria-hidden="true"></div>
+
+<!-- SCREEN 1: PROPOSAL -->
+<section id="screen-proposal" class="screen active">
+  <div class="proposal-card">
+    <div class="big-heart">💗</div>
+    <h1 class="script-title">Will you be my<br />girlfriend...</h1>
+    <p class="subtitle">...for another year? 🥹💍</p>
+    <button id="btn-yes" class="btn btn-primary">Yes! 💖</button>
+  </div>
+</section>
+
+<!-- SCREEN 2: PACKING CHECKLIST (popup style) -->
+<section id="screen-checklist" class="screen">
+  <div class="checklist-card">
+    <div class="checklist-emoji">🧳✨</div>
+    <h2 class="script-title small">Are you ready<br />&amp; packed?</h2>
+    <p class="subtitle small">Here's what you'll need for our weekend 💕</p>
+
+    <ul id="checklist-items" class="checklist-items"></ul>
+
+    <p id="checklist-progress" class="checklist-progress"></p>
+
+    <button id="btn-exit-checklist" class="btn btn-primary">I'm ready, let's go! →</button>
+  </div>
+</section>
+
+<!-- SCREEN 3: MAIN MAP -->
+<section id="screen-map" class="screen">
+  <div class="chicago-skyline" aria-hidden="true">
+    <svg viewBox="0 0 400 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="70" width="22" height="50" class="bldg" />
+      <rect x="24" y="55" width="16" height="65" class="bldg" />
+      <rect x="42" y="80" width="20" height="40" class="bldg" />
+      <!-- John Hancock Center: tapered trapezoid with X-bracing -->
+      <polygon points="66,120 70,35 92,35 98,120" class="bldg bldg-hero" />
+      <line x1="70" y1="35" x2="98" y2="120" class="brace" />
+      <line x1="98" y1="35" x2="70" y2="120" class="brace" />
+      <rect x="82" y="24" width="4" height="11" class="antenna" />
+      <rect x="102" y="88" width="18" height="32" class="bldg" />
+      <rect x="122" y="60" width="24" height="60" class="bldg" />
+      <rect x="128" y="68" width="3" height="3" class="window" />
+      <rect x="136" y="78" width="3" height="3" class="window" />
+      <rect x="128" y="90" width="3" height="3" class="window" />
+      <!-- Willis Tower: stepped setback top with twin antennas -->
+      <rect x="150" y="20" width="34" height="100" class="bldg bldg-hero" />
+      <rect x="156" y="10" width="12" height="10" class="bldg bldg-hero" />
+      <rect x="172" y="14" width="10" height="6" class="bldg bldg-hero" />
+      <rect x="160" y="2" width="3" height="9" class="antenna" />
+      <rect x="176" y="6" width="3" height="9" class="antenna" />
+      <rect x="158" y="30" width="3" height="3" class="window" />
+      <rect x="166" y="40" width="3" height="3" class="window" />
+      <rect x="174" y="50" width="3" height="3" class="window" />
+      <rect x="158" y="60" width="3" height="3" class="window" />
+      <rect x="174" y="70" width="3" height="3" class="window" />
+      <rect x="186" y="90" width="20" height="30" class="bldg" />
+      <rect x="208" y="65" width="18" height="55" class="bldg" />
+      <rect x="228" y="85" width="24" height="35" class="bldg" />
+      <rect x="254" y="72" width="16" height="48" class="bldg" />
+      <rect x="272" y="58" width="22" height="62" class="bldg" />
+      <rect x="278" y="66" width="3" height="3" class="window" />
+      <rect x="286" y="78" width="3" height="3" class="window" />
+      <!-- Navy Pier ferris wheel -->
+      <circle cx="330" cy="80" r="22" class="ferris-ring" />
+      <line x1="330" y1="58" x2="330" y2="102" class="brace" />
+      <line x1="308" y1="80" x2="352" y2="80" class="brace" />
+      <line x1="314" y1="64" x2="346" y2="96" class="brace" />
+      <line x1="346" y1="64" x2="314" y2="96" class="brace" />
+      <circle cx="330" cy="80" r="3" class="window" />
+      <rect x="326" y="100" width="8" height="20" class="bldg" />
+      <rect x="360" y="82" width="20" height="38" class="bldg" />
+      <rect x="382" y="94" width="18" height="26" class="bldg" />
+    </svg>
+  </div>
+
+  <header class="map-header">
+    <h2 class="pixel-title">Our Weekend Quest</h2>
+    <div class="chi-flag" title="Chicago">
+      <span class="stripe top"></span>
+      <span class="stars">✦✦✦✦</span>
+      <span class="stripe bottom"></span>
+    </div>
+    <p class="map-subtitle">Friday Night → Sunday Morning · Chicago 🌃</p>
+    <button id="btn-open-checklist" class="btn-pill">🧳 Checklist</button>
+  </header>
+
+  <div class="map-scroll">
+    <div id="road" class="road">
+      <div class="road-line" aria-hidden="true"></div>
+      <div id="stops-container" class="stops-container"></div>
+    </div>
+  </div>
+</section>
+
+<!-- STOP DETAIL MODAL -->
+<div id="modal-overlay" class="modal-overlay">
+  <div class="modal-card">
+    <button id="btn-close-modal" class="modal-close">✕</button>
+    <div id="modal-icon" class="modal-icon"></div>
+    <p id="modal-day" class="modal-day"></p>
+    <h3 id="modal-title" class="modal-title"></h3>
+    <p id="modal-desc" class="modal-desc"></p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
