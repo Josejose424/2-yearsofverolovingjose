@@ -178,6 +178,69 @@ html, body {
   margin: 6px 0 20px;
 }
 
+/* ---------- Love letter ---------- */
+.letter-card {
+  background: var(--cream);
+  border: 4px solid var(--pink);
+  border-radius: 32px;
+  box-shadow: 0 10px 0 var(--pink-dark), 0 16px 30px rgba(160, 44, 104, 0.25);
+  padding: 40px 28px;
+  max-width: 380px;
+  width: 100%;
+  text-align: center;
+  animation: popIn 0.5s cubic-bezier(.26,1.4,.44,1);
+}
+.envelope {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-body);
+  padding: 20px 0 8px;
+}
+.envelope-icon {
+  display: block;
+  font-size: 70px;
+  animation: pulse 1.6s ease-in-out infinite;
+}
+.envelope-hint {
+  font-weight: 700;
+  color: var(--pink-dark);
+  font-size: 15px;
+  margin: 10px 0 0;
+}
+.letter-body {
+  display: none;
+  text-align: left;
+}
+.letter-card.opened .envelope {
+  display: none;
+}
+.letter-card.opened .letter-body {
+  display: block;
+  animation: popIn 0.4s cubic-bezier(.26,1.4,.44,1);
+}
+.letter-heading {
+  font-family: var(--font-script);
+  font-size: 26px;
+  color: var(--pink-deep);
+  text-align: center;
+  margin: 0 0 16px;
+}
+.letter-text {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--text);
+  margin: 0 0 14px;
+}
+.letter-continue {
+  display: none;
+  margin-top: 6px;
+}
+.letter-card.opened .letter-continue {
+  display: inline-block;
+}
+
 /* ---------- Map screen ---------- */
 #screen-map {
   padding: 0;
@@ -230,7 +293,7 @@ html, body {
 .map-header {
   width: 100%;
   text-align: center;
-  padding: 22px 100px 14px 16px;
+  padding: 22px 112px 14px 16px;
   position: relative;
   z-index: 1;
   flex-shrink: 0;
@@ -277,10 +340,16 @@ html, body {
   color: var(--pink-dark);
   margin: 0;
 }
-.btn-pill {
+.header-pills {
   position: absolute;
   top: 18px;
   right: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+.btn-pill {
   font-family: var(--font-body);
   font-weight: 700;
   font-size: 13px;
@@ -290,6 +359,7 @@ html, body {
   border-radius: 999px;
   padding: 8px 14px;
   cursor: pointer;
+  white-space: nowrap;
 }
 
 .map-scroll {

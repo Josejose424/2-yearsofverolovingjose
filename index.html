@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Pacifico&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="style.css?v=4" />
 </head>
 <body>
 
@@ -39,6 +39,25 @@
     <p id="checklist-progress" class="checklist-progress"></p>
 
     <button id="btn-exit-checklist" class="btn btn-primary">I'm ready, let's go! →</button>
+  </div>
+</section>
+
+<!-- SCREEN 2.5: LOVE LETTER -->
+<section id="screen-letter" class="screen">
+  <div id="letter-card" class="letter-card">
+    <button id="envelope" class="envelope">
+      <span class="envelope-icon">💌</span>
+      <p class="envelope-hint">Tap to open</p>
+    </button>
+
+    <div class="letter-body">
+      <p class="letter-heading">For you 💕</p>
+      <p class="letter-text">Hi princess, I love you so so much, pooky dookie.</p>
+      <p class="letter-text">I just want you to know you are the most important part of my life, and I love you so so much — you mean the world to me. Happy 2 years! I know year two was rough, but let's make year three our best year yet.</p>
+      <p class="letter-text">I love you so so so much, and you really just mean the world to me. Te amo so so much, bebe, and I can't wait to celebrate our 4th, 5th, and 6th anniversary heheh. I can't wait to see what the future holds for us. &lt;3</p>
+    </div>
+
+    <button id="btn-continue-to-map" class="btn btn-primary letter-continue">Continue →</button>
   </div>
 </section>
 
@@ -98,7 +117,10 @@
       <span class="stripe bottom"></span>
     </div>
     <p class="map-subtitle">Friday Night → Sunday Morning · Chicago 🌃</p>
-    <button id="btn-open-checklist" class="btn-pill">🧳 Checklist</button>
+    <div class="header-pills">
+      <button id="btn-open-checklist" class="btn-pill">🧳 Checklist</button>
+      <button id="btn-open-letter" class="btn-pill">💌 Note</button>
+    </div>
   </header>
 
   <div class="map-scroll">
@@ -120,6 +142,6 @@
   </div>
 </div>
 
-<script src="app.js"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
